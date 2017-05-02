@@ -22,6 +22,7 @@ We consider origin/master to be the main branch where the source code of HEAD al
 We consider origin/development to be the main branch where the source code of HEAD always reflects a state with the latest delivered development changes for the next release. Some would call this the “integration branch”. This is where any automatic nightly builds are built from. Branch ini akan digunakan untuk tempat merge dari beberapa feature branch untuk mendapatkan versi project paling stabil. Pada branch ini juga akan digunakan sebagai tempat commit todo dari masing2 anggota dan status pengerjaan masing2 anggota.
 
 ![Main Branch](http://nvie.com/img/main-branches@2x.png)
+
 source : [Nvie Blog](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ### Feature Branch
@@ -33,4 +34,5 @@ Pada project ini terdapat 3 feature branch yaitu:
 Feature branches (or sometimes called topic branches) are used to develop new features for the upcoming or a distant future release.Branch ini merupakan tempat pengerjaan fitur2 yang akan dikerjakan oleh masing2 anggota.
 
 ![feature branch](http://nvie.com/img/fb@2x.png)
+
 source : [Nvie Blog](http://nvie.com/posts/a-successful-git-branching-model/)
