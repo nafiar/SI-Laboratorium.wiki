@@ -9,7 +9,9 @@ kami menggunkan work-flow yang sederhana dengan manajemen branch sebagai berikut
 
 Work flow ini adalah penyederhanaan dari work flow yang digunakan oleh Nvie. anda dapat melihat detail dari work flow ini pada artikel yang dibuat pada blog Nvie di sini : [Nvie Blog](http://nvie.com/posts/a-successful-git-branching-model/)
 
-<img src="http://nvie.com/img/git-model@2x.png" width=550 height=700>
+<p align="center">
+ <img src="http://nvie.com/img/git-model@2x.png" width=700 height=950>
+</p>
 
 source : [Nvie Blog](http://nvie.com/posts/a-successful-git-branching-model/)
 
