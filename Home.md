@@ -23,7 +23,7 @@ Pastikan composer sudah terinstal.
 
 Semua library yang digunakan Laravel terdapat di folder /vendor. Namun, folder ini tidak disertakan direpositori sehingga harus diunduh. Daftar apa saja yang harus diunduh ada di file /composer.json. Cara mengunduh library tersebut ada dua cara.
 
-Dengan perintah composer install / composer update dari Command Prompt pada root directory project. Jadi, buka CMD di C:\Users\lenovo\Desktop\Website\SI-Laboratorium, kemudian jalankan composer install. Bila anda masih belum menutup git bash setelah proses clone anda dapat menjalankan perintah berikut : 
+Dengan perintah composer install / composer update dari Command Prompt pada root directory project. Jadi, buka CMD di C:\Users\lenovo\Desktop\Website\SI-Laboratorium, kemudian jalankan composer install. Bila anda masih belum menutup git bash setelah proses clone anda harus masuk ke direktori project terlebih dahulu, masukkan perintah cd SI-Laboratorium kemudian anda dapat menjalankan perintah berikut : 
 
 `composer dump-autoload`
 
