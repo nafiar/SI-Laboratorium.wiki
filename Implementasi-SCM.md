@@ -39,7 +39,7 @@ Pada project ini terdapat 3 feature branch yaitu:
 Feature branches (or sometimes called topic branches) are used to develop new features for the upcoming or a distant future release.Branch ini merupakan tempat pengerjaan fitur2 yang akan dikerjakan oleh masing2 anggota.
 
 <p align="center">
- <img src="http://nvie.com/img/fb@2x.png" width=400 height=600>
+ <img src="http://nvie.com/img/fb@2x.png" width=200 height=600>
 </p>
 
 source : [Nvie Blog](http://nvie.com/posts/a-successful-git-branching-model/)
