@@ -3,6 +3,12 @@
 ### Git
 sebelum clone repositori pastikan anda sudah menginstall git. anda dapat download dan install git pada [https://git-scm.com/downloads](https://git-scm.com/downloads) 
 
+### Clone repositori
+Masuk ke folder tempat ada ingin memasang project ini. Klik kanan pada folder tempat anda ingin menginstal aplikasi misal C:\Users\lenovo\Desktop\Website > Pilih Git Bash here. Masukkan command berikut :
+
+`git clone https://github.com/nafiar/SI-Laboratorium.git`
+
+Masukkan username dan password pada text box yang akan muncul saat cloning repositori.
 
 # Penjelasan Work Flow
 Project pada repositori ini adalah Final Project dari mata kuliah Rekayasa Kebutuhan B. Tujuan pengerjaan project ini adalah untuk mengimplementasikan prototyping dan change management. Untuk menyempurnakan implementasi SCM kelompok kami menggunakan work flow pada repository ini. Grafik dari repositori ini dapat dilihat disini : [Grafik Repositori](https://github.com/nafiar/SI-Laboratorium/network). Berikut adalah penjelasan dari work-flow pada repositori kami.
