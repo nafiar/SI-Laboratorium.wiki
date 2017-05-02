@@ -26,16 +26,18 @@ Semua library yang digunakan Laravel terdapat di folder /vendor. Namun, folder i
 Dengan perintah composer install / composer update dari Command Prompt pada root directory project. Jadi, buka CMD di C:\Users\lenovo\Desktop\Website\SI-Laboratorium, kemudian jalankan composer install. Bila anda masih belum menutup git bash setelah proses clone anda dapat menjalankan perintah berikut : 
 
 `composer dump-autoload`
+
 `composer update`
 
 Karena project ini menggunakan Laravel maka harus setting environtmen. Setting environment sudah tersedia pada file /.env.example, untuk setting environtment and cukup menjalankan command berikut pada root direktori project. Jadi, buka CMD di C:\Users\lenovo\Desktop\Website\SI-Laboratorium, bila anda masih belum menutup git bash setelah proses di atas anda dapat menjalankan perintah berikut : 
 
 `cp .env.example .env`
-'php artisan key:generate'
+
+`php artisan key:generate`
 
 Untuk dapat menjalankan project pada localhost jalankan perintah berikut pada root direktori : 
 
-'php artisan serve'
+`php artisan serve`
 
 akan muncul hasil seperti berikut : "Laravel development server started: <http://127.0.0.1:8000>". Bila sudah muncul seperti ini web sudah bisa di akses di localhost pada port 8000
 
