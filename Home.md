@@ -19,7 +19,7 @@ Composer merupakan PHP package management, seperti apt-get di Linux. Untuk mengi
 ## Configurasi Laravel
 Pastikan composer sudah terinstal. 
 
-### instalasi Vendor Laravel
+### Instalasi Vendor Laravel
 
 Semua library yang digunakan Laravel terdapat di folder /vendor. Namun, folder ini tidak disertakan direpositori sehingga harus diunduh. Daftar apa saja yang harus diunduh ada di file /composer.json. Cara mengunduh library tersebut ada dua cara.
 
