@@ -62,13 +62,16 @@ Dokumen ini secara garis besar terdiri dari tiga bab dengan perincian sebagai be
 ●	Bab 3 Deskripsi Rinci Kebutuhan, mendeskripsikan kebutuhan khusus bagi Sistem Informasi Beasiswa, yang meliputi kebutuhan antarmuka eksternal, kebutuhan fungsionalitas, kebutuhan performansi, batasan perancangan, atribut sistem perangkat lunak, dan kebutuhan lain dari Sistem Informasi Teknik Informatika ITS. 
 
 2	Deskripsi Umum Perangkat Lunak
+
 2.1	Deskripsi Umum Sistem 
+
 Sistem informasi laboratorium teknik informatika ITS merupakan sistem yang menampung informasi laboratorium yang berada dalam teknik informatika ITS dan menjadi media yang antarmukanya membantu setiap warga teknik informatika ITS maupun masyarakat umum dalam proses reservasi. SI ini berisi informasi tentang laboratorium teknik informatika termasuk deskripsi, harga, serta fasilitas yang dimiliki wisma tersebut. Dalam sistem ini terdapat 3 pengguna yang berhubungan dengan sistem ini, yaitu penyewa (termasuk mahasiswa, dosen dan non-pegawai lainya), staff beserta pemilik wisma. Penyewa memiliki hak untuk mengakses informasi tentang wisma, melakukan reservasi, membatalkan reservasi, dan melakukan pembayaran. Petugas bertugas memanajemen data penyewa, memanajemen data reservasi serta membuat laporan dan rekapitulasi.  Pemilik hanya bertujuan untuk melihat hasil laporan saja. Sistem informasi ini dapat di akses oleh semua orang.
 Sistem perangkat lunak yang dibangun memiliki beberapa bagian utama berdasarkan pengguna, yaitu adalah sebagai berikut : 
 1)	Dari sisi User, sistem menyediakan berbagai macam fasilitas untuk mempermudah penggunaan dan lebih cepat dalam mengakses informasi tentang laboratorium teknik informatika termasuk fasilitas yang dimiliki, peminjaman laboratorium, barang hilang di laboratorium yang bersangkutan. Selain itu juga untuk membantu proses reservasi laboratorium.
 2)	Dari sisi admin, sistem dapat menangani beberapa proses pengelolaan jadwal peminjaman laboratorium, peminjaman fasilitas laboratorium, dan pengelolaan barang hilang.
 
 2.2	Fungsi Produk
+
 Perangkat Lunak SiHotMa  ini mempunyai beberapa fungsi utama, antara lain:
 1.	(SKPL-F1) Dapat menampilkan informasi laboratorium di Teknik Informatika ITS.
 2.	(SKPL-F2) Dapat melakukan reservasi laboratorium.
@@ -80,11 +83,13 @@ Perangkat Lunak SiHotMa  ini mempunyai beberapa fungsi utama, antara lain:
 8.	(SKPL-F8) Dapat mengonfirmasi peminjaman fasilitas.
 
 2.3	Karakteristik Pengguna
+
 Karakteristik pengguna dari Sistem Informasi Beasiswa ini dijabarkan dalam tabel sebagai berikut :
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26333831/ff0310a8-3f8a-11e7-8e5d-41f6344f5df4.png)
 
 2.4	Batasan
+
 Pengembangan Sistem wisma ini memiliki keterbatasan-keterbatasan yaitu sebagai berikut  :
 1.	Sistem Informasi Laboratorium Teknik Informatika ITS dibuat dengan menggunakan bahasa HTML, PHP.
 2.	Antarmuka hanya berupa tampilan menu sederhana.
@@ -95,70 +100,86 @@ Pengembangan Sistem wisma ini memiliki keterbatasan-keterbatasan yaitu sebagai b
 
 Aplikasi sistem informasi wisma di ITS ini akan berfungi dengan spesifikasi :
 Platform sistem operasi	: Microsoft Windows
-Versi sistem operasi		: Windows Server 2003/XP SP2/Vista/7/8/10
-DBMS				: SQL-Server
+Versi sistem operasi	: Windows Server 2003/XP SP2/Vista/7/8/10
+DBMS			: SQL-Server
 Kerangka kerja		: HTML dan PHP
 
 3	Deskripsi Umum Kebutuhan 
+
 3.1	Kebutuhan antarmuka eksternal
+
 3.1.1	Antarmuka pengguna
+
 SI Laboratory menggunakan antarmuka yang indah dilihat. Pengguna dapat mengakses menggunakan semua web browser.
 
 3.1.2	Antarmuka perangkat keras
+
 Sistem SI Laboratory berjalan di komputer server. Semua computer yang terinstall SIBES harus saling terhubung dalam LAN.
 
 3.1.3	Antarmuka perangkat lunak
+
 SI Laboratory adalah program yang akan dibangun menggunakan bahasa HTML, PHP, SQL-Server dan akan berjalan pada semua web browser
 
 3.1.4	Antarmuka komunikasi
+
 SI Laboratory merupakan sistem yang terhubung di jaringan internet.
 
 3.2	Deskripsi Fungsional
+
 3.2.1	Use Case Diagram 
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26333860/3640cfec-3f8b-11e7-9818-b8d14faee410.png)
 
 3.2.2	Fungsi 1: Melihat Jadwal Lab
+
 3.2.2.1	Skenario: Melihat Jadwal Lab
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26333896/872bc844-3f8b-11e7-921c-1ae5477380cd.png)
 
 3.2.3	Fungsi 2: Melihat Fasilitas Laboratorium
+
 3.2.3.1	Skenario: Melihat Fasilitas Laboratorium
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26333915/a4dc65b0-3f8b-11e7-8db4-3b23e148710d.png)
 
 3.2.4	Fungsi 3 : Melihat Barang Hilang
+
 3.2.4.1	Skenario: Melihat Barang Hilang
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26333989/1395cf1e-3f8c-11e7-95b6-c301390446f4.png)
 
 3.2.4.2	Fungsi 4 : Melakukan Reservasi
+
 3.2.4.3	Skenario: Melakukan Reservasi
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26334009/2f22cad4-3f8c-11e7-9cae-0ea1e3ef9f1c.png)
 
 3.2.5	Fungsi 5 : Meminjam Fasilitas Lab
+
 3.2.5.1	Skenario: Meminjam Fasilitas Lab
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26334030/4f3d50d2-3f8c-11e7-9095-998649ecb7c0.png)
 
 3.2.6	Fungsi 6 : Mengonfirmasi Peminjaman Fasilitas
+
 3.2.6.1	Skenario: Mengonfirmasi Peminjaman Fasilitas
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26334053/703d60ec-3f8c-11e7-9bec-e807be7744a9.png)
 
 3.2.7	Fungsi 7 : Mengonfirmasi Reservasi
+
 3.2.7.1	Skenario: Mengonfirmasi Reservasi
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26334077/9ad9df2e-3f8c-11e7-942c-c14be873ffcb.png)
 
 3.2.8	Fungsi 8 : Menambahkan Barang Hilang
+
 3.2.8.1	Skenario: Menambahkan Barang Hilang
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26334091/b5ee9412-3f8c-11e7-9d2a-c27a20b28115.png)
 
 3.2.9	Fungsi 9 : Merubah Data Barang Hilang
+
 3.2.9.1	Skenario: Merubah Data Barang Hilang
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26334104/cee62ff2-3f8c-11e7-8146-46eb169e5058.png)
