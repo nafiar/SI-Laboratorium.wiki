@@ -110,5 +110,51 @@ SI Laboratory merupakan sistem yang terhubung di jaringan internet.
 
 ![image](https://cloud.githubusercontent.com/assets/24291138/26333860/3640cfec-3f8b-11e7-9818-b8d14faee410.png)
 
+3.2.2	Fungsi 1: Melihat Jadwal Lab
+3.2.2.1	Skenario: Melihat Jadwal Lab
+
+![image](https://cloud.githubusercontent.com/assets/24291138/26333896/872bc844-3f8b-11e7-921c-1ae5477380cd.png)
+
+3.2.3	Fungsi 2: Melihat Fasilitas Laboratorium
+3.2.3.1	Skenario: Melihat Fasilitas Laboratorium
+
+![image](https://cloud.githubusercontent.com/assets/24291138/26333915/a4dc65b0-3f8b-11e7-8db4-3b23e148710d.png)
+
+3.2.4	Fungsi 3 : Melihat Barang Hilang
+3.2.4.1	Skenario: Melihat Barang Hilang
+
+![image](https://cloud.githubusercontent.com/assets/24291138/26333989/1395cf1e-3f8c-11e7-95b6-c301390446f4.png)
+
+3.2.4.2	Fungsi 4 : Melakukan Reservasi
+3.2.4.3	Skenario: Melakukan Reservasi
+
+![image](https://cloud.githubusercontent.com/assets/24291138/26334009/2f22cad4-3f8c-11e7-9cae-0ea1e3ef9f1c.png)
+
+3.2.5	Fungsi 5 : Meminjam Fasilitas Lab
+3.2.5.1	Skenario: Meminjam Fasilitas Lab
+
+![image](https://cloud.githubusercontent.com/assets/24291138/26334030/4f3d50d2-3f8c-11e7-9095-998649ecb7c0.png)
+
+3.2.6	Fungsi 6 : Mengonfirmasi Peminjaman Fasilitas
+3.2.6.1	Skenario: Mengonfirmasi Peminjaman Fasilitas
+
+![image](https://cloud.githubusercontent.com/assets/24291138/26334053/703d60ec-3f8c-11e7-9bec-e807be7744a9.png)
+
+3.2.7	Fungsi 7 : Mengonfirmasi Reservasi
+3.2.7.1	Skenario: Mengonfirmasi Reservasi
+
+![image](https://cloud.githubusercontent.com/assets/24291138/26334077/9ad9df2e-3f8c-11e7-942c-c14be873ffcb.png)
+
+3.2.8	Fungsi 8 : Menambahkan Barang Hilang
+3.2.8.1	Skenario: Menambahkan Barang Hilang
+
+![image](https://cloud.githubusercontent.com/assets/24291138/26334091/b5ee9412-3f8c-11e7-9d2a-c27a20b28115.png)
+
+3.2.9	Fungsi 9 : Merubah Data Barang Hilang
+3.2.9.1	Skenario: Merubah Data Barang Hilang
+
+![image](https://cloud.githubusercontent.com/assets/24291138/26334104/cee62ff2-3f8c-11e7-8146-46eb169e5058.png)
+
+
 dibawah ini kami sertakan link SKPL kelompok kami
 http://bit.ly/SKPL_SI-LAB
