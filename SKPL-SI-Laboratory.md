@@ -14,10 +14,13 @@ Jurusan Teknik Informatika - Institut Teknologi Sepuluh Nopember
 Kampus ITS Keputih Sukolilo Surabaya
 
 1	Pendahuluan
+
 1.1	Tujuan Penulisan Dokumen
+
 Dokumen ini berupa SKPL(Spesifikasi Kebutuhan Perangkat Lunak) atau SRS (Software Requirements Specification) Tujuan penulisan dokumen ini adalah memberikan penjelasan mengenai rancangan perangkat lunak dalam menajemen system informasi laboratorium di Teknik Informatika ITS yang baik. Penjelasam yang akan di maksudkan dalam dokumen ini, berisi penjelasan umum, spesifikasi fungsi dan sebagainya secara detil. Dokumen ini akan digunakan sebagai pemandu dalam pengembangan perangkat lunak serta sebagai bahan evaluasi baik pada saat proses maupun akhir dalam pengembanganya. Diharapkan dengan di susunnya dokumen ini, pengembangan perangkat lunak akan lebih terarah dan terfokus sehingga hasil dari pengembangan perangkat lunak akan menghasil perangkat lunak yang lebih baik dan terhindar dari ambiguitas maupun kekurangan lainnya. 
 
 1.2	Lingkup Masalah
+
 Perangkat lunak yang dibangun adalah Sistem Informasi Laboratorium di Teknik Informatika ITS, yaitu merupakan perangkat lunak berupa sebuah sistem informasi yang melayani pengenalan tentang Laboratorium di Teknik Informatika ITS serta membantu proses reservasi dalam Laboratorium Teknik Informatika ITS tersebut . Sistem yang dibangun tersebut dapat melakukan hal-hal sebagai berikut:
 1)	Menampung informasi Laboratorium Teknik Informatika ITS baik informasi tentang jenis laboratorium, fasilitas yang dimiliki, jadwal penggunaan laboratorium, dsb.
 2)	Menjadi media yang membantu dalam proses reservasi laboratorium.
@@ -25,6 +28,7 @@ Perangkat lunak yang dibangun adalah Sistem Informasi Laboratorium di Teknik Inf
 Dengan adanya sistem informasi Laboratorium Teknik Informatika ITS ini diharapkan agar warga Teknik Informatika ITS (baik mahasiswa, dosen, dsb) dapat lebih mudah dalam mengetahui info laboratorium yang ada (jadwal penggunaan laboratorium, fasilitas, barang hilang, dsb.).
 
 1.3	Definisi dan Istilah
+
 Berikut adalah daftar definisi dan istilah penting yang digunakan dalam dokumen SKPL ini:
 o	SRS	: Software Requirements Specification, atau SKPL	: Spesifikasi Kebutuhan Perangkat Lunak
 		Dokumen hasil analisis yang berisi spesifikasi kebutuhan perangkat lunak.
@@ -36,6 +40,7 @@ o	LAN	: Local Area Network
 o	SI Laboratory	: Sistem Informasi Laboratorium Teknik Informatika ITS
 
 1.4	Aturan Penamaan dan Penomoran
+
 Penulisan dokumen SKPL ini menggunakan berbagai macam aturan penamaan  dan penomoran yang berbeda-beda untuk beberapa bagian tertentu. Aturan penamaan dan penomoran yang digunakan berdasarkan hal/bagian tersebut adalah seperti yang tercantum pada Tabel 1 berikut ini.
 ![image](https://cloud.githubusercontent.com/assets/24291138/26333800/c34a2dc6-3f8a-11e7-9377-563ef47823a1.png)
 
@@ -49,8 +54,11 @@ Dokumen-dokumen yang digunakan sebagai referensi dalam pembuatan SKPL ini adalah
 1.6	Ikhtisar Dokumen
 
 Dokumen ini secara garis besar terdiri dari tiga bab dengan perincian sebagai berikut:
+
 ●	Bab 1 Pendahuluan, merupakan pengantar dokumen SKPL ini yang berisi tujuan penulisan dokumen, lingkup masalah, juga memuat definisi dan istilah yang digunakan  serta deskripsi umum dokumen yang merupakan ikhtisar dokumen SKPL.
+
 ●	Bab 2 Deskripsi Global Perangkat Lunak, mendefinisikan perspektif produk perangkat lunak serta asumsi dan ketergantungan yang digunakan dalam pengembangan Sistem Informasi Laboratorium Teknik Informatika ITS.
+
 ●	Bab 3 Deskripsi Rinci Kebutuhan, mendeskripsikan kebutuhan khusus bagi Sistem Informasi Beasiswa, yang meliputi kebutuhan antarmuka eksternal, kebutuhan fungsionalitas, kebutuhan performansi, batasan perancangan, atribut sistem perangkat lunak, dan kebutuhan lain dari Sistem Informasi Teknik Informatika ITS. 
 
 2	Deskripsi Umum Perangkat Lunak
