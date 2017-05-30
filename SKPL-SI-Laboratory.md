@@ -152,7 +152,7 @@ SI Laboratory merupakan sistem yang terhubung di jaringan internet.
 
 3.2.4.3	Skenario: Melakukan Reservasi
 
-![image](https://cloud.githubusercontent.com/assets/24291138/26334009/2f22cad4-3f8c-11e7-9cae-0ea1e3ef9f1c.png)
+![image](https://cloud.githubusercontent.com/assets/24291138/26567486/e8b2756e-4525-11e7-863f-95c0a471a739.png)
 
 3.2.5	Fungsi 5 : Meminjam Fasilitas Lab
 
@@ -170,7 +170,7 @@ SI Laboratory merupakan sistem yang terhubung di jaringan internet.
 
 3.2.7.1	Skenario: Mengonfirmasi Reservasi
 
-![image](https://cloud.githubusercontent.com/assets/24291138/26334077/9ad9df2e-3f8c-11e7-942c-c14be873ffcb.png)
+![image](https://cloud.githubusercontent.com/assets/24291138/26567516/1094e8fa-4526-11e7-9f1d-91fcdd81ec4f.png)
 
 3.2.8	Fungsi 8 : Menambahkan Barang Hilang
 
